@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 doorkeeper = { git = "https://github.com/Bindles/doorkeeper" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
